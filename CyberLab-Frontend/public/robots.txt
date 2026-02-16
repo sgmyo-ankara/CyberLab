@@ -1,0 +1,23 @@
+# ................................................................
+# .  _____           _            _   __  __                _    .
+# . |  __ \         | |          | | |  \/  |              | |   .
+# . | |__) |__ _ __ | |_ ___  ___| |_| \  / | __ _ _ __    | |   .
+# . |  ___/ _ \ '_ \| __/ _ \/ __| __| |\/| |/ _` | '_ \   | |   .
+# . | |  |  __/ | | | ||  __/\__ \ |_| |  | | (_| | |_) |  |_|   .
+# . |_|   \___|_| |_|\__\___||___/\__|_|  |_|\__,_| .__/   (_)   .
+# .                                               | |            .
+# .       WELCOME TO THE PENTESTMAP ALPHA         |_|            .
+# ................................................................
+
+User-agent: *
+Allow: /
+
+# Hey curiosity seeker! 
+# If you are reading this, you are already thinking like a pentester.
+# Found a bug? Don't be a script kiddie, report it like a pro.
+# 
+# PENTESTMAP_FLAG{R0B0TS_D0NT_SL33P_H4CK3R}
+#
+# MISSION: Find the vulnerabilities, map the network, secure the world.
+
+Sitemap: https://pentestmap.io/sitemap.xml
